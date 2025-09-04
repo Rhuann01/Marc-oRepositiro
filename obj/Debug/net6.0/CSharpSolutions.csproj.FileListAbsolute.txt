@@ -1,0 +1,5 @@
+/home/ubuntu/csharp_solutions/CSharpSolutions/obj/Debug/net6.0/CSharpSolutions.csproj.AssemblyReference.cache
+/home/ubuntu/csharp_solutions/CSharpSolutions/obj/Debug/net6.0/CSharpSolutions.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/csharp_solutions/CSharpSolutions/obj/Debug/net6.0/CSharpSolutions.AssemblyInfoInputs.cache
+/home/ubuntu/csharp_solutions/CSharpSolutions/obj/Debug/net6.0/CSharpSolutions.AssemblyInfo.cs
+/home/ubuntu/csharp_solutions/CSharpSolutions/obj/Debug/net6.0/CSharpSolutions.csproj.CoreCompileInputs.cache
