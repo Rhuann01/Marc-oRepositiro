@@ -1,11 +1,13 @@
 using System;
 
-namespace CSharpSolutions.Questao1
+namespace CSharpSolutions
 {
     public class Pessoa
     {
-        public Pessoa() { }
+    }
 
+    public class Questao1
+    {
         public static void Run()
         {
             Pessoa pessoa = new Pessoa();
@@ -13,4 +15,3 @@ namespace CSharpSolutions.Questao1
         }
     }
 }
-
